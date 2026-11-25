@@ -4,7 +4,7 @@ import { Send } from "lucide-react";
 import { useState } from "react";
 
 export function PushBroadcast() {
-  const [title, setTitle] = useState("ADIA");
+  const [title, setTitle] = useState("Planeaciones");
   const [body, setBody] = useState("");
   const [url, setUrl] = useState("");
   const [sending, setSending] = useState(false);

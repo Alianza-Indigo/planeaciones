@@ -107,13 +107,13 @@ export function prepararPlaneacion(raw: unknown) {
     input,
     prompt: buildPlanningPrompt(input),
     instrucciones:
-      "Genera todas las sesiones solicitadas siguiendo el prompt de ADIA. " +
+      "Genera todas las sesiones solicitadas siguiendo el prompt de Planeaciones. " +
       "No llames a APIs externas de IA. Utiliza el modelo de esta conversación. " +
       "No inventes PDA ni contenidos. Genera todas las sesiones completas sin abreviar. " +
       "Llama a preparar_materiales con el texto completo de la planeación y redacta los " +
       "materiales completos de cada sesión. Utiliza la capacidad de archivos de ChatGPT " +
-      "para generar directamente dos Word descargables: ADIA_planeacion.docx y " +
-      "ADIA_materiales_didacticos.docx. No envíes el contenido al servidor para " +
+      "para generar directamente dos Word descargables: Planeacion.docx y " +
+      "Materiales_didacticos.docx. No envíes el contenido al servidor para " +
       "convertirlo a DOCX. Conserva la estructura NEM y los apoyos DUA. No sustituyas " +
       "los dos archivos por texto del chat. Si ChatGPT no puede generar archivos, " +
       "informa la limitación sin afirmar que los documentos están disponibles.",
@@ -130,7 +130,7 @@ export function prepararMateriales(rawInput: unknown, planeacion: string) {
     prompt: buildMaterialesPrompt(input, planeacion),
     instrucciones: "Genera todos los materiales didácticos completos para cada sesión. " +
       "Después crea directamente con ChatGPT los documentos Word " +
-      "ADIA_planeacion.docx y ADIA_materiales_didacticos.docx, sin convertirlos " +
+      "Planeacion.docx y Materiales_didacticos.docx, sin convertirlos " +
       "en el servidor MCP. Ofrece los dos archivos reales para descarga; no los simules.",
   };
 }

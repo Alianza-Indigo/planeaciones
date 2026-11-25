@@ -1,7 +1,7 @@
 import type { CondicionNeuroinclusiva, PlanningInput } from "@/lib/generation/types";
 
 // ─────────────────────────────────────────────────────────────────────────
-// MOTOR ADIA — prompt maestro portado VERBATIM del sistema legacy
+// MOTOR Planeaciones — prompt maestro portado VERBATIM del sistema legacy
 // (adia_generate.php / Motor_ADIA). No se omite ninguna sección.
 // ─────────────────────────────────────────────────────────────────────────
 
@@ -605,7 +605,7 @@ Cierre el documento con: 'VERIFICACION FINAL: Se han generado ${sesiones} sesion
 export function buildMaterialesPrompt(input: PlanningInput, planContent: string): string {
   const { nivel, gradoLabel } = parseNivelGrado(input.grado);
   const perfiles = perfilesNeurologicos(input);
-  return `Eres el Ingeniero de Inclusion Pedagogica de ADIA. A partir de la siguiente planeacion didactica ya generada, produce los MATERIALES por sesion, listos para imprimir/usar.
+  return `Eres el Ingeniero de Inclusion Pedagogica de Planeaciones. A partir de la siguiente planeacion didactica ya generada, produce los MATERIALES por sesion, listos para imprimir/usar.
 
 CONTEXTO
 Nivel: ${nivel} ${gradoLabel} · Tema: ${input.proyecto} · Sesiones: ${input.sesiones} · Perfiles neurologicos del grupo: ${perfiles}

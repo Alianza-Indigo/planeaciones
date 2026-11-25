@@ -27,7 +27,7 @@ export function dispatchAdiaRpc(msg: RpcRequest): unknown {
         protocolVersion: "2025-11-25",
         capabilities: { tools: {}, resources: {} },
         serverInfo: { name: "adia-planeaciones", version: "1.0.0" },
-        instructions: "Abre ADIA con abrir_adia. Consulta contenidos y PDA reales del currículo. Llama preparar_planeacion para obtener el prompt. Genera la planeación completa y todos los materiales con el modelo de ChatGPT del docente. Crea directamente en ChatGPT dos documentos Word reales y descargables: ADIA_planeacion.docx y ADIA_materiales_didacticos.docx. El MCP sólo ofrece currículo y prompts; no convierte documentos. Si esta conversación no permite generar archivos, informa la limitación sin simular entregas."
+        instructions: "Abre Planeaciones con abrir_adia. Consulta contenidos y PDA reales del currículo. Llama preparar_planeacion para obtener el prompt. Genera la planeación completa y todos los materiales con el modelo de ChatGPT del docente. Crea directamente en ChatGPT dos documentos Word reales y descargables: Planeacion.docx y Materiales_didacticos.docx. El MCP sólo ofrece currículo y prompts; no convierte documentos. Si esta conversación no permite generar archivos, informa la limitación sin simular entregas."
       });
     case "notifications/initialized":
       return null;
@@ -36,7 +36,7 @@ export function dispatchAdiaRpc(msg: RpcRequest): unknown {
     case "tools/list":
       return reply(id, { tools: ADIA_TOOLS });
     case "resources/list":
-      return reply(id, { resources: [{ uri: ADIA_UI_URI, name: "Interfaz ADIA", mimeType: ADIA_UI_MIME }] });
+      return reply(id, { resources: [{ uri: ADIA_UI_URI, name: "Interfaz Planeaciones", mimeType: ADIA_UI_MIME }] });
     case "resources/templates/list":
       return reply(id, { resourceTemplates: [] });
     case "resources/read":
@@ -53,7 +53,7 @@ export function dispatchAdiaRpc(msg: RpcRequest): unknown {
         let result: unknown;
         switch (params.name) {
           case "abrir_adia":
-            result = { listo: true, mensaje: "Formulario interactivo ADIA disponible." };
+            result = { listo: true, mensaje: "Formulario interactivo Planeaciones disponible." };
             break;
           case "consultar_curriculo":
             if (typeof args.grado !== "string" ||

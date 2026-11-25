@@ -16,7 +16,7 @@ export async function POST() {
   }
 
   const enviadas = await sendPushToUser(session.user.id, {
-    title: "ADIA",
+    title: "Planeaciones",
     body: "¡Listo! Las notificaciones están activas en este dispositivo. 💜",
     url: "/planner",
   });
