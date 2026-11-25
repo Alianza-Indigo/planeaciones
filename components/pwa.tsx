@@ -137,11 +137,11 @@ export function Pwa() {
 
   return (
     <>
-      <div className="pwa-card" role="dialog" aria-label="Instalar ADIA">
+      <div className="pwa-card" role="dialog" aria-label="Instalar Planeaciones">
         <button className="pwa-close" onClick={dismiss} aria-label="Cerrar">
           <X size={16} />
         </button>
-        <div className="pwa-card-title">Lleva ADIA en tu teléfono</div>
+        <div className="pwa-card-title">Lleva Planeaciones en tu teléfono</div>
 
         {canInstallAndroid ? (
           <button className="pwa-btn" onClick={handleInstall}>

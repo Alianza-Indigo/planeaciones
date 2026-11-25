@@ -19,11 +19,11 @@ const syne = Syne({
 });
 
 export const metadata: Metadata = {
-  title: "ADIA — Generador de Planeaciones Didácticas",
+  title: "Planeaciones — Generador didáctico",
   description:
     "Herramienta de IA para docentes mexicanos. Genera planeaciones inclusivas alineadas a la Nueva Escuela Mexicana con adaptaciones neuroinclusivas.",
   openGraph: {
-    title: "ADIA — Planeaciones Didácticas con IA",
+    title: "Planeaciones Didácticas con IA",
     description:
       "Genera planeaciones NEM en minutos con adaptaciones para TDAH, TEA, dislexia y más.",
     url: "https://planeaciones.mx",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "ADIA",
+    title: "Planeaciones",
   },
   icons: {
     icon: [

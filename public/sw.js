@@ -1,4 +1,4 @@
-// Service worker de ADIA (PWA + Web Push).
+// Service worker de Planeaciones (PWA + Web Push).
 
 // Activación inmediata de nuevas versiones.
 self.addEventListener("install", () => {
@@ -17,7 +17,7 @@ self.addEventListener("fetch", () => {
 
 // Recepción de una notificación push.
 self.addEventListener("push", (event) => {
-  let data = { title: "ADIA", body: "Tienes una novedad.", url: "/planner" };
+  let data = { title: "Planeaciones", body: "Tienes una novedad.", url: "/planner" };
   try {
     if (event.data) data = { ...data, ...event.data.json() };
   } catch (e) {

@@ -56,21 +56,21 @@ const TESTIMONIOS = [
   {
     iniciales: "MF",
     texto:
-      "ADIA cambió mi forma de planear. Ahora tengo todo lo que necesito en un solo lugar y mis estudiantes participan más.",
+      "Esta plataforma cambió mi forma de planear. Ahora tengo todo lo que necesito en un solo lugar y mis estudiantes participan más.",
     nombre: "María Fernanda G.",
     rol: "Docente de primaria",
   },
   {
     iniciales: "JL",
     texto:
-      "La inclusión neurodivergente de ADIA es real y práctica. Me da estrategias claras para apoyar a cada estudiante.",
+      "La inclusión neurodivergente de la plataforma es real y práctica. Me da estrategias claras para apoyar a cada estudiante.",
     nombre: "Jorge Luis R.",
     rol: "Docente de secundaria",
   },
   {
     iniciales: "CM",
     texto:
-      "Como coordinadora, recomiendo ADIA a todo nuestro equipo. Ahorra tiempo y eleva la calidad de nuestras planeaciones.",
+      "Como coordinadora, recomiendo esta plataforma a todo nuestro equipo. Ahorra tiempo y eleva la calidad de nuestras planeaciones.",
     nombre: "Claudia M.",
     rol: "Coordinadora académica",
   },
@@ -116,7 +116,7 @@ export function LandingPage({
               <Image src="/images/logo-alianza-indigo.png" alt="" width={34} height={34} priority />
             </span>
             <span>
-              <span className="lp-brand-name">ADIA</span>
+              <span className="lp-brand-name">Planeaciones</span>
               <span className="lp-brand-sub">Asistente Docente de Inteligencia Artificial</span>
             </span>
           </div>
@@ -144,7 +144,7 @@ export function LandingPage({
               La plataforma educativa más avanzada para crear planeaciones <span className="lp-grad">inclusivas</span>
             </h1>
             <p className="lp-lead">
-              ADIA genera planeaciones completas alineadas al NEM con guion docente, materiales, evaluación e inclusión
+              La plataforma genera planeaciones completas alineadas al NEM con guion docente, materiales, evaluación e inclusión
               neurodivergente integrada.
             </p>
             <div className="lp-hero-cta">
@@ -162,7 +162,7 @@ export function LandingPage({
                 </span>
                 <span>
                   <strong>+20,000</strong>
-                  <span>Docentes confían en ADIA</span>
+                  <span>Docentes confían en la plataforma</span>
                 </span>
               </div>
               <div className="lp-metric">
@@ -191,7 +191,7 @@ export function LandingPage({
             <Image
               className="lp-laptop-image"
               src="/images/lap-land.png"
-              alt="Vista de ADIA en una laptop con interfaz de generación de planeaciones"
+              alt="Vista de Planeaciones en una laptop con interfaz de generación de planeaciones"
               width={1448}
               height={1086}
               priority
@@ -226,7 +226,7 @@ export function LandingPage({
         <div className="lp-container lp-compare-grid">
           <div>
             <h2>
-              ADIA no solo genera una planeación. <span className="lp-grad">Te enseña a acompañar mejor a tus estudiantes.</span>
+              La plataforma no solo genera una planeación. <span className="lp-grad">Te enseña a acompañar mejor a tus estudiantes.</span>
             </h2>
             <p>
               Cada elemento de tu planeación incluye orientaciones prácticas para comprender, adaptar y potenciar el
@@ -250,7 +250,7 @@ export function LandingPage({
               </div>
             </div>
             <div className="lp-vs-box good">
-              <h4>Con ADIA</h4>
+              <h4>Con la plataforma</h4>
               <div className="lp-vs-list">
                 {CON_ADIA.map((item) => (
                   <div className="lp-vs-item good" key={item}>
@@ -268,7 +268,7 @@ export function LandingPage({
       <section className="lp-section">
         <div className="lp-container">
           <h2 className="lp-section-title">
-            Docentes que ya transforman su práctica con <span className="lp-grad">ADIA</span>
+            Docentes que ya transforman su práctica con <span className="lp-grad">Planeaciones</span>
           </h2>
           <div className="lp-tcards">
             {TESTIMONIOS.map((t) => (
@@ -354,7 +354,7 @@ export function LandingPage({
         <div className="lp-container">
           <div className="lp-cta">
             <div>
-              <h2>Acompaña mejor a tus estudiantes con ADIA</h2>
+              <h2>Acompaña mejor a tus estudiantes con Planeaciones</h2>
               <p>
                 Planear con propósito es enseñar con impacto. Únete a miles de docentes que ya están transformando la
                 educación.
@@ -381,7 +381,7 @@ export function LandingPage({
                 </span>
                 <span>
                   <span className="lp-brand-name" style={{ color: "#fff" }}>
-                    ADIA
+                    Planeaciones
                   </span>
                   <span className="lp-brand-sub" style={{ color: "rgba(255,255,255,.6)" }}>
                     Alianza Índigo

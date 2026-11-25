@@ -7,7 +7,7 @@ import { getSession } from "@/lib/auth";
 export const runtime = "nodejs";
 
 export const metadata: Metadata = {
-  title: "Mi perfil docente — ADIA",
+  title: "Mi perfil docente — Planeaciones",
 };
 
 export default async function PerfilPage() {

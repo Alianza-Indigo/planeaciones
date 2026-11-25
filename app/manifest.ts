@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "ADIA — Asistente Docente",
-    short_name: "ADIA",
+    name: "Planeaciones — Asistente Docente",
+    short_name: "Planeaciones",
     description:
       "Genera planeaciones didácticas alineadas al NEM con inclusión neurodivergente.",
     start_url: "/planner",

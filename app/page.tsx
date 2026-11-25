@@ -8,9 +8,9 @@ import { getAnnualPriceCents, getMonthlyPriceCents } from "@/lib/settings";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "ADIA — Asistente Docente de Inteligencia Artificial",
+  title: "Planeaciones — Asistente Docente de Inteligencia Artificial",
   description:
-    "ADIA genera planeaciones completas alineadas al NEM con guion docente, materiales, evaluación e inclusión neurodivergente integrada.",
+    "La plataforma genera planeaciones completas alineadas al NEM con guion docente, materiales, evaluación e inclusión neurodivergente integrada.",
 };
 
 export default async function HomePage() {

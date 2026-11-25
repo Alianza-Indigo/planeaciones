@@ -7,7 +7,7 @@ import { getSession } from "@/lib/auth";
 export const runtime = "nodejs";
 
 export const metadata: Metadata = {
-  title: "Generación — ADIA",
+  title: "Generación — Planeaciones",
 };
 
 export default async function PlannerPage() {

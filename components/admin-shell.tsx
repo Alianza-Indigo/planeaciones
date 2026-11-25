@@ -49,7 +49,7 @@ export function AdminShell({ children, email }: { children: React.ReactNode; ema
         </button>
         <div className="logo-mark">AI</div>
         <div className="header-text">
-          <h1>ADIA · Admin</h1>
+          <h1>Planeaciones · Admin</h1>
           <p>{email ?? "Panel de operación"}</p>
         </div>
         <Link className="header-cta" href="/planner">
@@ -65,7 +65,7 @@ export function AdminShell({ children, email }: { children: React.ReactNode; ema
           <div className="sidebar-brand">
             <div className="logo-mark">AI</div>
             <div>
-              <div className="sidebar-brand-name">ADIA</div>
+              <div className="sidebar-brand-name">Planeaciones</div>
               <div className="sidebar-brand-subtitle">Panel de administración</div>
             </div>
           </div>

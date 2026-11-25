@@ -662,7 +662,7 @@ export function TeacherDashboard() {
     { id: "preview", label: "Vista previa", icon: Eye },
     { id: "historial", label: "Historial", icon: History },
   ];
-  const userName = session?.user?.name || nombreDocente || "Docente ADIA";
+  const userName = session?.user?.name || nombreDocente || "Docente";
   const userRole = esAdmin ? "Administrador" : "Docente";
   const userInitials =
     userName
@@ -887,7 +887,7 @@ export function TeacherDashboard() {
         </button>
         <Image src="/images/logo-alianza-indigo.png" alt="" width={34} height={34} className="header-logo" />
         <div className="header-text">
-          <h1>ADIA</h1>
+          <h1>Planeaciones</h1>
           <p>Alianza Índigo Neurodivergente</p>
         </div>
         <span className="badge">Docente</span>
@@ -900,7 +900,7 @@ export function TeacherDashboard() {
           <div className="sidebar-brand">
             <Image src="/images/logo-alianza-indigo.png" alt="" width={72} height={72} className="sidebar-logo" />
             <div>
-              <div className="sidebar-brand-name">ADIA</div>
+              <div className="sidebar-brand-name">Planeaciones</div>
               <div className="sidebar-brand-subtitle">Alianza Índigo Neurodivergente</div>
             </div>
           </div>
@@ -990,7 +990,7 @@ export function TeacherDashboard() {
                     </div>
                     <div className="intro-copy">
                       <h2>Genera una clase completa, no solo una planeación</h2>
-                      <p>ADIA organiza todos los datos obligatorios de la planeación NEM en un flujo guiado.</p>
+                      <p>La plataforma organiza todos los datos obligatorios de la planeación NEM en un flujo guiado.</p>
                       <div className="intro-meta">
                         <div className="meta-item">
                           <MessageSquare size={18} />
@@ -1616,7 +1616,7 @@ function PlanningSidePanel({
           <div className="mini-preview-head">
             <div>
               <Image src="/images/logo-alianza-indigo.png" alt="" width={26} height={26} />
-              <strong>ADIA</strong>
+              <strong>Planeaciones</strong>
             </div>
             <span>{periodoPlaneado || "Bloque 1"}</span>
           </div>

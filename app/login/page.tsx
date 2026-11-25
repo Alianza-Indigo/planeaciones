@@ -6,7 +6,7 @@ export default function LoginPage() {
       <header className="header">
         <div className="logo-mark">AI</div>
         <div className="header-text">
-          <h1>ADIA</h1>
+          <h1>Planeaciones</h1>
           <p>Alianza Índigo Neurodivergente A.C.</p>
         </div>
         <span className="badge">NEM 2025</span>

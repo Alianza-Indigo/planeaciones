@@ -37,7 +37,7 @@ export default async function AdminHomePage() {
     <>
       <div className="page-header">
         <span className="eyebrow">Admin</span>
-        <h1>Operación de ADIA</h1>
+        <h1>Operación de Planeaciones</h1>
         <p>Resumen de usuarios, pagos, generaciones y drafts temporales.</p>
       </div>
 

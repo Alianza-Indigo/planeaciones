@@ -6,8 +6,8 @@ import Link from "next/link";
 import "./instalar.css";
 
 export const metadata: Metadata = {
-  title: "Instala ADIA en tu teléfono",
-  description: "Guía rápida para instalar ADIA como app en Android e iPhone en 2 pasos.",
+  title: "Instala Planeaciones en tu teléfono",
+  description: "Guía rápida para instalar Planeaciones como app en Android e iPhone en 2 pasos.",
 };
 
 export default function InstalarPage() {
@@ -17,12 +17,12 @@ export default function InstalarPage() {
         <header className="install-head">
           <Image
             src="/images/logo-alianza-indigo.png"
-            alt="ADIA"
+            alt="Planeaciones"
             width={72}
             height={72}
             className="install-logo"
           />
-          <h1>Instala ADIA en tu teléfono</h1>
+          <h1>Instala Planeaciones en tu teléfono</h1>
           <p>
             Tenla como app, con su propio ícono y a pantalla completa. Sin abrir el navegador cada vez. Toma 30
             segundos.
@@ -55,7 +55,7 @@ export default function InstalarPage() {
               <li className="install-step">
                 <span className="install-step-num">3</span>
                 <span className="install-step-text">
-                  <CheckCircle2 size={16} className="ic" /> Listo: el ícono de ADIA aparece junto a tus apps.
+                  <CheckCircle2 size={16} className="ic" /> Listo: el ícono de Planeaciones aparece junto a tus apps.
                 </span>
               </li>
             </ol>
@@ -93,7 +93,7 @@ export default function InstalarPage() {
               <li className="install-step">
                 <span className="install-step-num">4</span>
                 <span className="install-step-text">
-                  <CheckCircle2 size={16} className="ic" /> Listo: ADIA queda en tu pantalla de inicio.
+                  <CheckCircle2 size={16} className="ic" /> Listo: La aplicación queda en tu pantalla de inicio.
                 </span>
               </li>
             </ol>
@@ -111,7 +111,7 @@ export default function InstalarPage() {
 
         <div className="install-cta">
           <Link href="/planner">
-            Abrir ADIA <ArrowRight size={17} />
+            Abrir Planeaciones <ArrowRight size={17} />
           </Link>
         </div>
       </div>
