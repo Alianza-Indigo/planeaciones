@@ -69,6 +69,7 @@ model User {
   drafts          PlanningDraft[]
   createdPrompts  PromptTemplate[] @relation("PromptAuthor")
   pushSubscriptions PushSubscription[]
+  suggestions     Suggestion[]
   createdAt       DateTime         @default(now())
   updatedAt       DateTime         @updatedAt
 }
@@ -244,4 +245,16 @@ model PlanningDraft {
 
   @@index([userId, expiresAt])
   @@index([expiresAt])
+}
+
+model Suggestion {
+  id         String   @id @default(cuid())
+  userId     String
+  message    String   @db.Text
+  createdAt  DateTime @default(now())
+  reviewedAt DateTime?
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([createdAt, id])
+  @@index([reviewedAt, createdAt])
 }

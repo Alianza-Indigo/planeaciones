@@ -10,6 +10,7 @@ import {
   LayoutDashboard,
   LogOut,
   Menu,
+  MessageSquare,
   Settings,
   Sparkles,
   UserRound,
@@ -34,6 +35,7 @@ const navLinks: NavLink[] = [
   { href: "/admin/generations", label: "Generaciones", icon: FileText },
   { href: "/admin/prompts", label: "Prompts", icon: GraduationCap },
   { href: "/admin/notifications", label: "Notificaciones", icon: Bell },
+  { href: "/admin/sugerencias", label: "Sugerencias", icon: MessageSquare },
   { href: "/admin/settings", label: "Ajustes", icon: Settings },
 ];
 

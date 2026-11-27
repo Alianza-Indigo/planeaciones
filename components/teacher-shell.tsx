@@ -1,6 +1,6 @@
 "use client";
 
-import { IdCard, LogOut, Menu, Sparkles, UserRound } from "lucide-react";
+import { IdCard, LogOut, Menu, MessageSquare, Sparkles, UserRound } from "lucide-react";
 import type { Route } from "next";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -17,6 +17,7 @@ const navLinks: NavLink[] = [
   { href: "/planner", label: "Generación", icon: Sparkles },
   { href: "/perfil", label: "Mi perfil", icon: IdCard },
   { href: "/cuenta", label: "Mi cuenta", icon: UserRound },
+  { href: "/sugerencias", label: "Buzón de sugerencias", icon: MessageSquare },
 ];
 
 export function TeacherShell({ children }: { children: React.ReactNode }) {

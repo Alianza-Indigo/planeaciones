@@ -938,6 +938,10 @@ export function TeacherDashboard() {
               Mi membresía
             </a>
           ) : null}
+          <a className="nav-item" href="/sugerencias">
+            <MessageSquare size={20} />
+            Buzón de sugerencias
+          </a>
           <a className="nav-item help" href="mailto:contacto@alianzaindigo.org">
             <HelpCircle size={20} />
             Centro de ayuda
