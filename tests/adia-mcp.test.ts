@@ -59,8 +59,8 @@ describe("Word creado por ChatGPT", () => {
     const init = dispatchAdiaRpc({ jsonrpc:"2.0", id:21, method:"initialize" }) as {
       result: { instructions: string };
     };
-    expect(init.result.instructions).toContain("ADIA_planeacion.docx");
-    expect(init.result.instructions).toContain("ADIA_materiales_didacticos.docx");
+    expect(init.result.instructions).toContain("Planeacion.docx");
+    expect(init.result.instructions).toContain("Materiales_didacticos.docx");
     expect(init.result.instructions).not.toContain("exportar_documentos_docx");
   });
 });
